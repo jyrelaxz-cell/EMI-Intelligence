@@ -1,0 +1,121 @@
+site_title: EMI Intelligence Weekly
+lookback_days: 10
+max_items: 20
+min_score: 3.0
+timezone: Asia/Shanghai
+
+queries:
+  - 'EMI shielding material OR electromagnetic shielding material'
+  - 'EMI shielding product launch OR EMC filter new product'
+  - 'conductive elastomer OR EMI gasket OR shielding film'
+  - 'EMI automotive EV data center 5G aerospace medical'
+  - 'MXene graphene carbon nanotube EMI shielding'
+  - 'EMC industry trend electromagnetic interference'
+  - 'site:3m.com EMI shielding'
+  - 'site:parker.com chomerics EMI new product'
+  - 'site:laird.com EMI shielding new product'
+  - 'site:henkel-adhesives.com EMI shielding electronics'
+  - 'site:tdk.com EMI filter new product'
+  - 'site:we-online.com EMC new product'
+
+direct_feeds:
+  - name: Microwave Journal
+    url: https://www.microwavejournal.com/rss/topic/3794-emc-emi-electromagnetic-compatibility-electromagnetic-interference-channel
+    weight: 2.0
+  - name: Power Electronics News EMI
+    url: https://www.powerelectronicsnews.com/tag/emi/feed/
+    weight: 1.8
+
+include_keywords:
+  - EMI
+  - EMC
+  - electromagnetic interference
+  - electromagnetic compatibility
+  - shielding
+  - common mode choke
+  - ferrite
+  - conducted emissions
+  - radiated emissions
+  - absorber
+  - conductive gasket
+  - conductive elastomer
+  - shielding effectiveness
+
+exclude_keywords:
+  - celebrity
+  - entertainment
+  - cryptocurrency
+  - electromagnetic induction cooking
+
+categories:
+  Materials:
+    - material
+    - polymer
+    - elastomer
+    - silicone
+    - gasket
+    - foam
+    - fabric
+    - coating
+    - film
+    - foil
+    - ferrite
+    - absorber
+    - graphene
+    - mxene
+    - carbon nanotube
+    - conductive adhesive
+    - conductive ink
+  Product Launches:
+    - launch
+    - launches
+    - introduces
+    - unveils
+    - releases
+    - new product
+    - expands portfolio
+    - availability
+    - series
+  End Applications:
+    - automotive
+    - electric vehicle
+    - ev
+    - charging
+    - data center
+    - server
+    - artificial intelligence
+    - 5g
+    - 6g
+    - radar
+    - medical
+    - aerospace
+    - defense
+    - wearable
+    - smartphone
+    - robotics
+    - industrial
+  Industry Trends:
+    - market
+    - trend
+    - forecast
+    - regulation
+    - standard
+    - sustainability
+    - supply chain
+    - symposium
+    - conference
+    - research
+    - patent
+
+source_weights:
+  IEEE: 2.3
+  Microwave Journal: 2.0
+  Power Electronics News: 1.8
+  TDK: 2.2
+  3M: 2.2
+  Parker: 2.2
+  Laird: 2.2
+  Henkel: 2.2
+  Würth Elektronik: 2.2
+  Schaffner: 2.1
+  TE Connectivity: 2.1
