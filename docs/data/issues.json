@@ -1,3 +1,22 @@
 {
-  "issues": []
+  "issues": [
+    {
+      "id": "2026-W48",
+      "title": "EMI Weekly Digest · 2026-12-03",
+      "period": "2026-11-23 to 2026-12-03",
+      "generated_at": "2026-12-03T07:48+00:00",
+      "items": [
+        {
+          "title": "3M EMI Shielding Gasket Tapes for Industrial and manufacturing - 3M",
+          "summary": "3M EMI Shielding Gasket Tapes for Industrial and manufacturing 3M",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRGdrd25KSk9jTlJaTTZHdHpUc0hESUpHZkpnVG9iR1NnNUlaQlpRQ3Y0a3N0RXVndDFKNEdtSDdwODNSZlM5VEFQNGZ1ZWZ0MjRGa1prZkt6RG96Z1QtWXl3eXp3M3FsNl9EUTVkMTRCZzZyZlo0WElKeXZEeTdnVVNRTG1TM3NuRFBacVF1Wm9CZVp6R3NJVU1JZGgxNkZqVjc0Nm1udHpGdVluMlJUX3VNNlEtREtMZnVsdGVzbW8zVmZ2S0g4VFNaRG1BQ1RJ",
+          "source": "3M",
+          "category": "Materials",
+          "score": 4.36,
+          "why_it_matters": "Potential input for formulation, shielding architecture, or material benchmarking; verify frequency band, thickness, SE, conductivity, and environmental durability.",
+          "published": "2026-11-29"
+        }
+      ]
+    }
+  ]
 }
