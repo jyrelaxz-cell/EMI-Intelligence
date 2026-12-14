@@ -1,6 +1,54 @@
 {
   "issues": [
     {
+      "id": "2026-W50",
+      "title": "EMI Weekly Digest · 2026-12-14",
+      "period": "2026-12-04 to 2026-12-14",
+      "generated_at": "2026-12-14T02:23+00:00",
+      "items": [
+        {
+          "title": "3M EMI Shielding Gasket Tapes - 3M",
+          "summary": "3M EMI Shielding Gasket Tapes 3M",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnhXdWh1bkxPeHFfRWpSZG84WGtMcDh1ZFptS1pBNDRRMDRoN0s2R01wZTk4UFRxalNfVTJxblIwY21QYWI3TDUtRFpRaTVCbXVZOC1oM0NjZFV1c2JoWVdjMDhJeFZ0aWFCS3lIZzRiS2RXb0RiX18zOHExdlVYMEhYTWFWMVYydE5ZVGh3OEJGRUFCOWVV",
+          "source": "3M",
+          "category": "Materials",
+          "score": 4.54,
+          "why_it_matters": "Potential input for formulation, shielding architecture, or material benchmarking; verify frequency band, thickness, SE, conductivity, and environmental durability.",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "3M EMI Shielding Gasket Tapes for OEM & Tier - 3M",
+          "summary": "3M EMI Shielding Gasket Tapes for OEM & Tier 3M",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM0FrOEYyc0YyMG1FNHIwR2ZRdDFyV3NxYnVEbFZhaEUwWENZRkljb0Zrc0s3aXJOVXo5OXREUUlXODB2V1gtSGdzNldvNE1PenFnX3hHMndwUGtjaEtTZXBTdjNvX3V2bDhIRWFGY1NkM1JmQlFaeUZfMlBZRGJVUEQwUGI1dFYteHdCaUJLZjdxRVV2VmNQb1pPbVBTbWp0a0Z3RE1ocmNkLVB0eTd6cTRUN0E",
+          "source": "3M",
+          "category": "Materials",
+          "score": 4.46,
+          "why_it_matters": "Potential input for formulation, shielding architecture, or material benchmarking; verify frequency band, thickness, SE, conductivity, and environmental durability.",
+          "published": "2026-12-11"
+        },
+        {
+          "title": "3M™ Electrically Conductive Gasket Tape MSG7200SDX, 500 mm X 40 m, 1 Roll/Case - 3M",
+          "summary": "3M™ Electrically Conductive Gasket Tape MSG7200SDX, 500 mm X 40 m, 1 Roll/Case 3M",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10TFF4V2o2eVBwanVkRE42WGZkWTRpNUJOT0k1NEdVaWJPRHdpMjFiZUY3dnJhb1BTSU1qYUtpYy01R3JkTm1RR082ZlN4R19ROVhOS0h3MA",
+          "source": "3M",
+          "category": "Materials",
+          "score": 4.42,
+          "why_it_matters": "Potential input for formulation, shielding architecture, or material benchmarking; verify frequency band, thickness, SE, conductivity, and environmental durability.",
+          "published": "2026-12-09"
+        },
+        {
+          "title": "Advanced semiconductor packaging - next.henkel-adhesives.com",
+          "summary": "Advanced semiconductor packaging next.henkel-adhesives.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOXNNVTRldTlxWEoxUUp3THFQODZ4bmFkUWZjd0pLOTdteFRrV3NZREIydTU2d1Nucy0yUERNYl84elhRaXVJcVV0a2JtaUVHb2xBeGJoVHplUnpsS1FVbHI1WWlYZFVOaEkxWUtFUTBCeENEd2E4RlpZbFNwUFRrZkdhN3NqNmZIZ2NUcXRSdVdjVVZT",
+          "source": "next.henkel-adhesives.com",
+          "category": "Industry Trends",
+          "score": 4.2,
+          "why_it_matters": "Useful for technology and market direction; separate measured technical evidence from forecasts and secondary reporting.",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
       "id": "2026-W49",
       "title": "EMI Weekly Digest · 2026-12-07",
       "period": "2026-11-27 to 2026-12-07",
